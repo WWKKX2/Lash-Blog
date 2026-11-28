@@ -1,0 +1,25 @@
+diff --git a/dist/vite-plugin-astro-icon.js b/dist/vite-plugin-astro-icon.js
+index 7148911d421fe0090be2c45120567010288643ee..0919601d1cca6eb4ec52742b72c0c10b5ef28e64 100644
+--- a/dist/vite-plugin-astro-icon.js
++++ b/dist/vite-plugin-astro-icon.js	
+@@ -1,5 +1,6 @@
+ import { createHash } from "node:crypto";
+ import { parse, resolve } from "node:path";
++import { fileURLToPath } from "node:url";
+ import { mkdir, readFile, writeFile } from "node:fs/promises";
+ import loadLocalCollection from "./loaders/loadLocalCollection.js";
+ import loadIconifyCollections from "./loaders/loadIconifyCollections.js";
+@@ -33,10 +34,11 @@ export function createPlugin({ include = {}, iconDir = "src/icons", svgoOptions
+             }
+         },
+         configureServer({ watcher, moduleGraph }) {
+-            watcher.add(resolve(root.pathname, iconDir));
++            const iconDirPath = fileURLToPath(new URL(iconDir, root));
++            watcher.add(iconDirPath);
+             watcher.on("all", async (_, filepath) => {
+                 const parsedPath = parse(filepath);
+-                const resolvedIconDir = resolve(root.pathname, iconDir);
++                const resolvedIconDir = iconDirPath;
+                 const isSvgFileInIconDir = parsedPath.dir.startsWith(resolvedIconDir) &&
+                     parsedPath.ext === ".svg";
+                 const isAstroConfig = parsedPath.name === "astro.config";

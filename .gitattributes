@@ -1,0 +1,10 @@
+*.js linguist-language=astro
+* text=auto eol=lf
+
+# Windows 脚本必须保持 CRLF，否则 cmd 解析可能出错
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# 补丁文件保持 LF，避免 pnpm patch 校验失败
+*.patch text eol=lf
+*.diff text eol=lf
