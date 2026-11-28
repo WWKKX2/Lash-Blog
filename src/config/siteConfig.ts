@@ -49,7 +49,7 @@ export const siteConfig: SiteConfig = {
 	subtitle: "记录 · 思考 · 折腾",
 
 	// 站点 URL
-	site_url: "https://lash-blog.pages.dev",
+	site_url: "https://WWKKX2.github.io",
 
 	// 站点描述
 	description:

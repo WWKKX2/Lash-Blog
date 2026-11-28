@@ -1,9 +1,9 @@
 name: Deploy to GitHub Pages
 
-# 仅手动触发。GitHub Pages 的「项目站点」地址是 https://<用户名>.github.io/<仓库名>/，
-# 部署前需要先把 src/config/siteConfig.ts 的 site_url 改成该地址，
-# 并在 astro.config.mjs 里配置 base（项目站点不在根路径），否则资源链接会 404。
-# 若使用「用户站点」（仓库名 <用户名>.github.io，部署在根路径），则无需 base。
+# 部署到「用户站点」仓库 WWKKX2.github.io（根路径，无需配置 base）。
+# 前置条件：仓库 Settings → Pages → Source 选 GitHub Actions。
+# 若改部署到「项目站点」https://<用户名>.github.io/<仓库名>/，
+# 则需把 site_url 改成该地址并在 astro.config.mjs 里配置 base，否则 /assets 绝对路径会 404。
 on:
   workflow_dispatch:
 
