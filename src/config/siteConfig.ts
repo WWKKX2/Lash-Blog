@@ -56,13 +56,7 @@ export const siteConfig: SiteConfig = {
 		"Virshow 的个人博客，用来记录技术折腾、读书笔记和日常思考。想到什么写什么，慢慢积累。",
 
 	// 站点关键词
-	keywords: [
-		"Virshow",
-		"个人博客",
-		"技术笔记",
-		"读书",
-		"Astro",
-	],
+	keywords: ["Virshow", "个人博客", "技术笔记", "读书", "Astro"],
 
 	// 主题色
 	themeColor: {
@@ -111,10 +105,10 @@ export const siteConfig: SiteConfig = {
 		// 例如: { type: "image", value: "assets/images/logo.png", valueDark: "assets/images/logo-dark.png", alt: "Logo" }
 		// 使用 Astro 图标库时不需要设置 valueDark，图标会自动跟随主题亮暗色切换
 		logo: {
-				type: "icon",
-				value: "material-symbols:book-2-rounded",
-				alt: "Virshow",
-			},
+			type: "icon",
+			value: "material-symbols:book-2-rounded",
+			alt: "Virshow",
+		},
 		// 导航栏标题
 		title: "Virshow",
 		// 全宽导航栏，导航栏是否占满屏幕宽度
