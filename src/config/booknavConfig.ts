@@ -32,6 +32,13 @@ export const booknavConfig: BooknavGroup[] = [
 		weight: 110,
 		items: [
 			{
+				title: "WKX2's MBTI",
+				url: "https://wwkkx2.github.io/WKX2-s-MBTI/",
+				desc: "可离线阅读与自测的十六型人格图谱",
+				icon: "material-symbols:psychology",
+				weight: 11,
+			},
+			{
 				title: "成绩报告工具",
 				url: "https://wwkkx2.github.io/Grade-Report-Tool/",
 				desc: "高中六科成绩记录、雷达图与院校层次参考",
