@@ -32,6 +32,13 @@ export const booknavConfig: BooknavGroup[] = [
 		weight: 110,
 		items: [
 			{
+				title: "Expl 文件管理器",
+				url: "https://wwkkx2.github.io/Expl/",
+				desc: "仿 macOS Finder 的本地文件管理器（在线演示）",
+				icon: "material-symbols:folder-open-rounded",
+				weight: 12,
+			},
+			{
 				title: "WKX2's MBTI",
 				url: "https://wwkkx2.github.io/WKX2-s-MBTI/",
 				desc: "可离线阅读与自测的十六型人格图谱",
