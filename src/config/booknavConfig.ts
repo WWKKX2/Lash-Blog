@@ -32,6 +32,13 @@ export const booknavConfig: BooknavGroup[] = [
 		weight: 110,
 		items: [
 			{
+				title: "日记 Local Journal",
+				url: "https://wwkkx2.github.io/Local-Journal/",
+				desc: "数据就是你文件夹里 .md 文件的本地 Markdown 日记本",
+				icon: "material-symbols:edit-note",
+				weight: 13,
+			},
+			{
 				title: "Expl 文件管理器",
 				url: "https://wwkkx2.github.io/Expl/",
 				desc: "仿 macOS Finder 的本地文件管理器（在线演示）",
@@ -48,7 +55,7 @@ export const booknavConfig: BooknavGroup[] = [
 			{
 				title: "成绩报告工具",
 				url: "https://wwkkx2.github.io/Grade-Report-Tool/",
-				desc: "高中六科成绩记录、雷达图与院校层次参考",
+				desc: "高中六科成绩记录、雷达图、3D 数据沙盘与成绩报告海报",
 				icon: "material-symbols:monitoring",
 				weight: 10,
 			},
