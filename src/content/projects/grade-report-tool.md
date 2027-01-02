@@ -1,8 +1,8 @@
 ---
 title: "成绩报告工具"
 published: 2026-10-02
-order: 150
-description: "面向新高一 / 高二 / 高三的成绩记录与分析工具。v1.1.0 换上 INK & ULTRAMARINE 新设计，新增 3D 数据沙盘、2160×2920 成绩报告海报导出与 Windows 单文件 exe。"
+order: 190
+description: "面向新高一 / 高二 / 高三的成绩记录与分析工具。v1.2.0 新增滚动叙事「长卷」主页（第 8 视图），与 INK & ULTRAMARINE 重设计、3D 数据沙盘、2160×2920 成绩报告海报和 Windows 单文件 exe 一起打包。"
 image: "https://opengraph.githubassets.com/1/WWKKX2/Grade-Report-Tool"
 status: "published"
 tags:
@@ -27,12 +27,19 @@ link:
 
 这个工具把每次考试的六科成绩录进去，剩下的交给图表和统计。
 
-## v1.1.0 新东西（2026-12-31）
+## 更新记录
+
+**v1.2.0（2027-01-02）**
+
+- **长卷主页（默认落地页，第 8 视图）**：卷首融合概览核心（总分平均 / 最近完整 / 最强科目 / 平均班排年排 / 六科 chips / 录入·导出·图表入口）；01 成长山景（四层纸面山脊 + 群青太阳 + 三张「海拔便笺」讲过去历程 / 最近状态 / 未来展望）；02 成绩回望全屏舞台（两页 560px 六科大雷达、成长曲线重播、七档层次阶梯）；03 六科分析；04 历次考试横向画廊；手机与减弱动效下自动降级为原生横滑
+- exe 同步更新到 v1.2.0（约 7.4 MB）
+
+**v1.1.0（2026-12-31）**
 
 - **INK & ULTRAMARINE 重设计**：墨色 + 群青的新视觉，深色模式换肤是从主题按钮位置晕开的软边径向「墨染」过渡
 - **立体数据沙盘**：零依赖 Canvas 2D 自研透视投影，六科均分柱阵 / 总分塔阵 / 层次阶梯三个场景，可拖动环绕、悬停读数、双击复位
 - **导出报告图片**：一键生成 `2160 × 2920` PNG 成绩报告海报（纯 Canvas 离屏排版，不截 DOM），预览可切「浅色纸面 / 深色图纸」
-- **Windows 单文件 exe**：Go + WebView2，仿 macOS 标题栏，单个 `GradeReport.exe`（约 7.7 MB）双击即用，可随便挪位置
+- **Windows 单文件 exe**：Go + WebView2，仿 macOS 标题栏，单个 `GradeReport.exe` 双击即用，可随便挪位置
 - **作者主页入口**：顶部导航、页脚、设置内链统一指向 GitHub 主页，exe 内点击交给系统默认浏览器打开
 
 ## 功能
@@ -47,7 +54,7 @@ link:
 
 ## 技术形态
 
-单个 `index.html` 约 4869 行 / 223 KB（HTML + CSS + JS 全内联）。没有 CDN、没有 `fetch`、没有 ES Module、不需要服务器、不需要构建，Chrome / Edge / Firefox 双击就能开。数据存在浏览器 `localStorage`，设置里可以导出 JSON 备份。
+单个 `index.html` 约 6699 行 / 331 KB（HTML + CSS + JS 全内联）。没有 CDN、没有 `fetch`、没有 ES Module、不需要服务器、不需要构建，Chrome / Edge / Firefox 双击就能开。数据存在浏览器 `localStorage`，设置里可以导出 JSON 备份。
 
 exe 版内嵌同一份 `index.html`，数据落在 `%LOCALAPPDATA%\GradeReportTool\WebView2`，与浏览器直开的那份互相独立，两边可用 JSON 导入导出互通。
 

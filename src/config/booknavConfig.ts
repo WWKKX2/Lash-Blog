@@ -62,7 +62,7 @@ export const booknavConfig: BooknavGroup[] = [
 			{
 				title: "Lash Todo",
 				url: "https://wwkkx2.github.io/Lash-todo/",
-				desc: "用可缩放时间地图代替列表的 todo",
+				desc: "可缩放时间地图 todo，浏览器 / Windows 桌面 / 终端 TUI 三端",
 				icon: "material-symbols:timeline",
 				weight: 9,
 			},
